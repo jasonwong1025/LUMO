@@ -1,6 +1,6 @@
 # LUMO · The Christmas Railway
 
-**[Play Chapter I — The First Departure](https://jasonwong1025.github.io/LUMO/)**
+**[Play Chapter I — The First Departure](https://lumo.jasonwong.top/)**
 
 ![Engine No. 25 at the station on Christmas Eve](Preview.jpg)
 
